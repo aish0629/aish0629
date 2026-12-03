@@ -1,5 +1,7 @@
 # Aishwarya Ahire
 
+![From Linux to CUDA, illustrated as a transit route from a Linux terminal to a GPU](assets/from-linux-to-cuda.jpg)
+
 **Software engineer studying CUDA and GPU programming**
 
 My software engineering background is in C#, .NET, Angular, and SQL. I’ve also been studying Linux systems programming through *The Linux Programming Interface* and exploring filesystem notifications with a directory watcher. I’m bringing that same hands-on approach to CUDA.
