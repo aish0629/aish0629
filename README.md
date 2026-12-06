@@ -21,6 +21,6 @@ My software engineering background is in C#, .NET, Angular, and SQL. I’ve also
 <details>
 <summary>Developer quote</summary>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=2000&color=C2FFC7&center=true&vCenter=true&random=false&width=800&lines=Code+never+lies;+comments+sometimes+do.+-+Ron+Jeffries" alt="Developer Quote"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=2000&color=C2FFC7&center=true&vCenter=true&random=false&width=800&lines=A+fast+kernel+can+still+spend+the+whole+trip+waiting+for+a+transfer." alt="Developer Quote"/>
 
 </details>
